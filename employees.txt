@@ -1,0 +1,3 @@
+1,samantha,it,23000.0
+2,anupama,cse,24000.0
+3,nandini,ece,34000.0
